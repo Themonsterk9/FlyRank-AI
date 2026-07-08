@@ -35,3 +35,5 @@ fix:
 docs:
 
 refactor:
+
+Always write clean, reusable code.

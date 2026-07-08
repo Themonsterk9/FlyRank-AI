@@ -1,6 +1,6 @@
 # FlyRank AI
 
-An AI-powered SEO content optimization platform.
+Built as the FlyRank capstone project.
 
 ## Tech Stack
 
